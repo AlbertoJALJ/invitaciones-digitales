@@ -1,6 +1,7 @@
 "use client";
 import { useState } from "react";
 import type { Diseno, Estilo, Tema } from "@/lib/estilos";
+import { ruta } from "@/lib/ruta";
 
 export function Catalogo({ estilos, disenos, temas }: { estilos: Estilo[]; disenos: Diseno[]; temas: Tema[] }) {
   const [diseno, setDiseno] = useState<string>("todos");
@@ -34,8 +35,8 @@ export function Catalogo({ estilos, disenos, temas }: { estilos: Estilo[]; disen
       <ul className="rejilla">
         {visibles.map((e) => (
           <li key={e.id} className="ficha">
-            <a href={`/muestra/${e.id}/`} target="_blank" rel="noopener" className="telefono" aria-label={`Ver estilo ${e.numero}`}>
-              <iframe src={`/muestra/${e.id}/`} loading="lazy" tabIndex={-1} title={`Estilo ${e.numero}`} />
+            <a href={ruta(`/muestra/${e.id}/`)} target="_blank" rel="noopener" className="telefono" aria-label={`Ver estilo ${e.numero}`}>
+              <iframe src={ruta(`/muestra/${e.id}/`)} loading="lazy" tabIndex={-1} title={`Estilo ${e.numero}`} />
             </a>
             <div className="ficha-info">
               <span className="ficha-numero">Estilo {String(e.numero).padStart(2, "0")}</span>

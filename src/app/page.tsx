@@ -3,6 +3,7 @@ import { Rama } from "@/components/Adorno";
 import { DISENOS, ESTILOS, TEMAS } from "@/lib/estilos";
 import { todosLosEventos } from "@/lib/eventos";
 import { NEGOCIO } from "@/lib/config";
+import { ruta } from "@/lib/ruta";
 import { enlaceWhatsapp, nombresUnidos } from "@/lib/formato";
 
 const INCLUYE = [
@@ -50,7 +51,7 @@ export default function Inicio() {
           <ul className="ejemplos">
             {ejemplos.map((e) => (
               <li key={e.slug}>
-                <a href={`/${e.slug}/`}>
+                <a href={ruta(`/${e.slug}/`)}>
                   <strong>{nombresUnidos(e.nombres)}</strong>
                   <span>{e.titulo}</span>
                 </a>

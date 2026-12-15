@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { Invitacion } from "@/components/Invitacion";
 import { buscarEvento, todosLosEventos } from "@/lib/eventos";
 import { nombresUnidos, partesFecha, zona } from "@/lib/formato";
+import { ruta } from "@/lib/ruta";
 
 export const dynamicParams = false;
 
@@ -18,7 +19,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!evento) return {};
   const titulo = `${evento.titulo} · ${nombresUnidos(evento.nombres)}`;
   const descripcion = `Te invitamos a celebrar el ${partesFecha(evento.fecha, zona(evento)).larga}.`;
-  const imagen = evento.portada?.foto;
+  const imagen = evento.portada?.foto ? ruta(evento.portada.foto) : undefined;
   return {
     title: titulo,
     description: descripcion,

@@ -117,6 +117,18 @@ Después puedes conectar tu propio dominio (ej. `invitaciones.tudominio.com`).
 
 Las invitaciones de clientes llevan `noindex` para que no aparezcan en Google; solo los eventos con `"ejemplo": true` se muestran en tu página principal.
 
+## Publicar en GitHub Pages
+
+El repositorio trae el workflow `.github/workflows/pages.yml`, que compila y publica el sitio en cada push a `main`.
+
+1. Una sola vez, en GitHub: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+2. Haz push a `main` (o en la pestaña **Actions** corre "Publicar en GitHub Pages").
+3. El sitio queda en `https://albertojalj.github.io/invitaciones-digitales/` y cada invitación en `https://albertojalj.github.io/invitaciones-digitales/<evento>/`.
+
+En una cuenta gratuita de GitHub, Pages solo funciona si el repositorio es **público**, lo que deja a la vista todo el código y los datos de los eventos. Con GitHub Pro sí funciona en un repositorio privado (el sitio publicado igual es público). Si prefieres no hacerlo público, usa Cloudflare Pages, que funciona con repositorios privados.
+
+Como el sitio vive en una subcarpeta, el workflow compila con `NEXT_PUBLIC_BASE_PATH=/invitaciones-digitales`. En el JSON de los eventos sigue escribiendo las rutas como `/eventos/...`; el prefijo se agrega solo.
+
 ## Personalizar tu negocio
 
 En `src/lib/config.ts` pon el nombre de tu negocio, tu ciudad y tu WhatsApp de ventas (aparece el botón "Pedir mi invitación" en la página principal y el crédito al pie de cada invitación).

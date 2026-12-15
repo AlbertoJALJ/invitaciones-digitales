@@ -6,6 +6,7 @@ import type { Evento, Lugar } from "@/lib/tipos";
 import type { IdDiseno, TipoAdorno } from "@/lib/estilos";
 import { buscarEstilo } from "@/lib/estilos";
 import { NEGOCIO } from "@/lib/config";
+import { ruta } from "@/lib/ruta";
 import {
   enlaceCalendario,
   enlaceMapa,
@@ -109,7 +110,7 @@ function LugarTarjeta({ lugar, adorno, porDefecto, numero }: { lugar: Lugar; ado
   const id = porDefecto === "Recepción" ? "recepcion" : "ceremonia";
   return (
     <Tarjeta id={id} adorno={adorno} titulo={lugar.titulo ?? porDefecto} numero={numero} etiqueta={lugar.titulo ?? porDefecto}>
-      {lugar.foto && <img className="lugar-foto" src={lugar.foto} alt={lugar.nombre} loading="lazy" />}
+      {lugar.foto && <img className="lugar-foto" src={ruta(lugar.foto)} alt={lugar.nombre} loading="lazy" />}
       <p className="lugar-nombre">{lugar.nombre}</p>
       <p className="lugar-direccion">{lugar.direccion}</p>
       {lugar.hora && <p className="lugar-hora">{formatoHora(lugar.hora)}</p>}
@@ -138,7 +139,7 @@ export function Invitacion({ evento }: { evento: Evento }) {
       <section id="portada" className={`sec sec-portada ${conFoto ? "con-foto" : "sin-foto"}`}>
         <div
           className="portada"
-          style={conFoto ? ({ "--foto": `url("${evento.portada!.foto}")` } as React.CSSProperties) : undefined}
+          style={conFoto ? ({ "--foto": `url("${ruta(evento.portada!.foto)}")` } as React.CSSProperties) : undefined}
         >
           <Esquinas tipo={adorno} />
           <Rama tipo={adorno} className="portada-rama" />
@@ -253,7 +254,7 @@ export function Invitacion({ evento }: { evento: Evento }) {
         <Tarjeta id="galeria" adorno={adorno} titulo="Galería" numero={num()} etiqueta="Momentos">
           <div className="galeria">
             {evento.galeria.map((src) => (
-              <img key={src} src={src} alt="" loading="lazy" />
+              <img key={src} src={ruta(src)} alt="" loading="lazy" />
             ))}
           </div>
         </Tarjeta>
@@ -300,7 +301,7 @@ export function Invitacion({ evento }: { evento: Evento }) {
         <p className="pie-nombres">{nombres}</p>
         {NEGOCIO.credito && (
           <p className="credito">
-            Invitación digital por <a href="/">{NEGOCIO.nombre}</a>
+            Invitación digital por <a href={ruta("/")}>{NEGOCIO.nombre}</a>
           </p>
         )}
       </footer>
@@ -315,7 +316,7 @@ export function Invitacion({ evento }: { evento: Evento }) {
       data-tipo={evento.tipo}
       data-nombres={evento.nombres.length > 1 ? "pareja" : "uno"}
     >
-      <MusicaProvider src={evento.cancion?.archivo}>
+      <MusicaProvider src={ruta(evento.cancion?.archivo) || undefined}>
         {diseno.id === "carta" && <Sobre iniciales={monograma} nombres={nombres} />}
         <main className="inv-contenido">
           {ORDEN[diseno.id].map((id) => {
