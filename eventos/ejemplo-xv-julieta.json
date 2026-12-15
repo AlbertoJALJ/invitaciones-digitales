@@ -1,0 +1,46 @@
+{
+  "estilo": "clasico-rosa",
+  "tipo": "xv",
+  "ejemplo": true,
+  "titulo": "Mis XV años",
+  "nombres": ["Julieta Nicolle"],
+  "fecha": "2027-07-02T19:00:00-06:00",
+  "portada": { "frase": "Hay momentos que se guardan para siempre en el corazón." },
+  "mensaje": {
+    "texto": "Con la bendición de Dios y el amor de mi familia, celebro mis XV años, agradeciendo cada recuerdo vivido y cada sueño por alcanzar. Quiero invitarte a compartir conmigo un momento único.",
+    "firma": "Julieta"
+  },
+  "cancion": {
+    "archivo": "/eventos/demo/cancion.mp3",
+    "titulo": "Melodía de muestra",
+    "artista": "Invitaciones Digitales",
+    "frase": "Mis XV años, una de las fechas más importantes de mi vida. Gracias por ser parte de este momento."
+  },
+  "personas": [
+    { "titulo": "Mis padres", "nombres": ["Raúl Santiago", "Verónica Cruz"] },
+    { "titulo": "Mis padrinos", "nombres": ["Héctor Toledo", "Isabel Toledo"] }
+  ],
+  "ceremonia": {
+    "titulo": "Ceremonia religiosa",
+    "nombre": "Parroquia de ejemplo",
+    "direccion": "Calle Ejemplo 1, Centro, Juchitán, Oax.",
+    "hora": "19:00"
+  },
+  "recepcion": {
+    "titulo": "Recepción",
+    "nombre": "Salón de ejemplo",
+    "direccion": "Av. Ejemplo 200, Juchitán, Oax.",
+    "hora": "21:00"
+  },
+  "vestimenta": {
+    "titulo": "Total black",
+    "ellos": "Traje formal",
+    "ellas": "Vestido largo",
+    "nota": "Por favor no acudir con otro color."
+  },
+  "sobres": {
+    "texto": "Tu presencia es el regalo más valioso para mí. Si deseas tener un detalle adicional, agradeceré tu muestra de cariño en sobre."
+  },
+  "aviso": "Con mucho cariño les informamos que nuestra celebración será solo para adultos.",
+  "confirmacion": { "whatsapp": "520000000000", "fechaLimite": "2027-06-15" }
+}

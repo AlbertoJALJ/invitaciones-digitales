@@ -1,0 +1,33 @@
+{
+  "estilo": "arco-salvia",
+  "tipo": "boda",
+  "ejemplo": true,
+  "titulo": "Nos casamos",
+  "nombres": ["Ana", "Luis"],
+  "fecha": "2027-11-20T17:00:00-06:00",
+  "portada": { "frase": "Y de pronto, todo tuvo sentido." },
+  "mensaje": {
+    "texto": "Después de tantos momentos juntos, decidimos unir nuestras vidas. Nos encantaría que nos acompañes a celebrar el inicio de nuestra nueva historia.",
+    "firma": "Ana & Luis"
+  },
+  "cancion": {
+    "archivo": "/eventos/demo/cancion.mp3",
+    "titulo": "Melodía de muestra",
+    "artista": "Invitaciones Digitales",
+    "frase": "La canción de nuestra historia."
+  },
+  "personas": [
+    { "titulo": "Padres de la novia", "nombres": ["Fernando López", "Patricia Gómez"] },
+    { "titulo": "Padres del novio", "nombres": ["Ricardo Santos", "Elena Torres"] },
+    { "titulo": "Padrinos de velación", "nombres": ["Luis Vega", "Mariana Vega"] }
+  ],
+  "ceremonia": { "titulo": "Ceremonia", "nombre": "Templo de ejemplo", "direccion": "Calle Ejemplo 10, Centro", "hora": "17:00" },
+  "recepcion": { "titulo": "Recepción", "nombre": "Jardín de ejemplo", "direccion": "Carretera Ejemplo km 5", "hora": "19:30" },
+  "vestimenta": { "titulo": "Formal", "ellos": "Traje", "ellas": "Vestido largo", "nota": "Evitar el color blanco." },
+  "sobres": {
+    "texto": "Su presencia es nuestro mejor regalo. Si desean tener un detalle con nosotros, contamos con lluvia de sobres.",
+    "mesaRegalos": [{ "nombre": "Mesa de regalos", "url": "https://example.com" }]
+  },
+  "aviso": "Amamos a sus pequeños, pero esta celebración será solo para adultos.",
+  "confirmacion": { "whatsapp": "520000000000", "fechaLimite": "2027-10-31", "maxPases": 6 }
+}

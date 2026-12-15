@@ -1,0 +1,29 @@
+{
+  "name": "invitaciones-digitales",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Plantilla de invitaciones digitales web: 50 estilos, canción, contador, mapas y confirmación por WhatsApp.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "npx serve out",
+    "revisar": "tsc --noEmit",
+    "nuevo": "node scripts/nuevo-evento.mjs",
+    "cancion": "node scripts/comprimir-cancion.mjs",
+    "foto": "node scripts/comprimir-foto.mjs"
+  },
+  "engines": {
+    "node": ">=20.9"
+  },
+  "dependencies": {
+    "next": "^16.5.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/node": "^26.6.12"
+  }
+}

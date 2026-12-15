@@ -1,0 +1,52 @@
+{
+  "estilo": "clasico-rosa",
+  "tipo": "xv",
+  "titulo": "Mis XV años",
+  "nombres": ["Nombre de la festejada"],
+  "fecha": "2027-07-03T19:00:00-06:00",
+  "portada": {
+    "foto": "/eventos/SLUG/portada.webp",
+    "frase": "Hay momentos que se guardan para siempre en el corazón."
+  },
+  "mensaje": {
+    "texto": "Con la bendición de Dios y el amor de mi familia, celebro mis XV años. Quiero invitarte a compartir conmigo una noche llena de alegría.",
+    "firma": "Nombre"
+  },
+  "cancion": {
+    "archivo": "/eventos/SLUG/cancion.mp3",
+    "titulo": "Nombre de la canción",
+    "artista": "Artista",
+    "frase": "Gracias por ser parte de este momento tan especial en mi vida."
+  },
+  "personas": [
+    { "titulo": "Mis padres", "nombres": ["Papá", "Mamá"] },
+    { "titulo": "Mis padrinos", "nombres": ["Padrino", "Madrina"] }
+  ],
+  "ceremonia": {
+    "titulo": "Ceremonia religiosa",
+    "nombre": "Parroquia ...",
+    "direccion": "Calle, número, colonia, ciudad",
+    "hora": "18:00"
+  },
+  "recepcion": {
+    "titulo": "Recepción",
+    "nombre": "Salón ...",
+    "direccion": "Calle, número, colonia, ciudad",
+    "hora": "20:00",
+    "foto": "/eventos/SLUG/salon.webp"
+  },
+  "vestimenta": {
+    "titulo": "Formal",
+    "ellos": "Traje formal",
+    "ellas": "Vestido largo",
+    "nota": "El color rosa está reservado para la quinceañera."
+  },
+  "sobres": {
+    "texto": "Tu presencia es el regalo más valioso. Si deseas tener un detalle, agradeceré tu muestra de cariño en sobre."
+  },
+  "aviso": "Con cariño les informamos que nuestra celebración será solo para adultos.",
+  "confirmacion": {
+    "whatsapp": "529710000000",
+    "fechaLimite": "2027-06-15"
+  }
+}

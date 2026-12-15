@@ -1,0 +1,27 @@
+{
+  "estilo": "carta-azul",
+  "tipo": "bautizo",
+  "ejemplo": true,
+  "titulo": "Mi bautizo",
+  "nombres": ["Mateo"],
+  "fecha": "2027-03-14T12:00:00-06:00",
+  "portada": { "frase": "Un pequeño milagro de Dios." },
+  "mensaje": {
+    "texto": "Con mucha alegría queremos compartir contigo el día en que recibiré el sacramento del bautismo.",
+    "firma": "Mateo"
+  },
+  "cancion": {
+    "archivo": "/eventos/demo/cancion.mp3",
+    "titulo": "Melodía de muestra",
+    "artista": "Invitaciones Digitales"
+  },
+  "personas": [
+    { "titulo": "Mis papás", "nombres": ["Carlos Ramírez", "Sofía Jiménez"] },
+    { "titulo": "Mis padrinos", "nombres": ["Miguel Ángel Ortiz", "Gabriela Ortiz"] }
+  ],
+  "ceremonia": { "titulo": "Ceremonia", "nombre": "Capilla de ejemplo", "direccion": "Calle Ejemplo 22, Centro", "hora": "12:00" },
+  "recepcion": { "titulo": "Recepción", "nombre": "Jardín de ejemplo", "direccion": "Calle Ejemplo 80", "hora": "14:00" },
+  "vestimenta": { "titulo": "Casual elegante", "nota": "Ven cómodo, celebraremos en jardín." },
+  "sobres": { "texto": "Tu cariño es el mejor regalo. Si deseas tener un detalle, habrá lluvia de sobres." },
+  "confirmacion": { "whatsapp": "520000000000", "fechaLimite": "2027-03-01" }
+}

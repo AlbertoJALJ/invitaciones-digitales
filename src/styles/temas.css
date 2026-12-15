@@ -1,0 +1,318 @@
+/*
+ * 10 TEMAS: colores, tipografías y adornos.
+ * Cada tema solo define variables; los diseños (disenos.css) las usan.
+ * Para crear un tema nuevo: copia un bloque, cámbiale el nombre y
+ * agrégalo a TEMAS en src/lib/estilos.ts.
+ */
+
+/* Valores comunes */
+[class*="tema-"] {
+  --titulo-mayus: none;
+  --titulo-espacio: 0.02em;
+  --radio-boton: 999px;
+  --sombra: 0 10px 30px -18px rgba(60, 30, 20, 0.35);
+  --sombra-carta: 0 30px 60px -30px rgba(40, 20, 10, 0.45);
+  --patron: none;
+  --campo: rgba(255, 255, 255, 0.65);
+  --sello: color-mix(in srgb, var(--acento) 75%, #000);
+}
+
+/* 1. Rosa palo — rosa empolvado y oro rosa */
+.tema-rosa {
+  --fondo: #f8ece8;
+  --fondo-2: #f3e0da;
+  --superficie: #fffaf8;
+  --texto: #5b3a36;
+  --suave: #8a6a65;
+  --primario: #b9786f;
+  --sobre-primario: #fff;
+  --acento: #d4a094;
+  --borde: #ecd6cf;
+  --orn-1: #e0b2a7;
+  --orn-2: #b9786f;
+  --orn-3: #d8a497;
+  --orn-4: #f0cfc6;
+  --f-script: var(--font-great-vibes), cursive;
+  --f-titulo: var(--font-cormorant), serif;
+  --f-cuerpo: var(--font-montserrat), sans-serif;
+  --portada-fondo: radial-gradient(ellipse at top, #fff7f4 0%, #f6e1db 60%, #efd2ca 100%);
+  --portada-texto: #6b4440;
+  --portada-acento: #b9786f;
+}
+
+/* 2. Negro y oro — gala art déco */
+.tema-oro {
+  --fondo: #0e0e0e;
+  --fondo-2: #15140f;
+  --superficie: #1a1914;
+  --texto: #f3e9d2;
+  --suave: #bcae8f;
+  --primario: #d4af37;
+  --sobre-primario: #0e0e0e;
+  --acento: #e6c766;
+  --borde: #3a3324;
+  --orn-1: #d4af37;
+  --orn-2: #9c8030;
+  --orn-3: #e6c766;
+  --orn-4: #6d5a22;
+  --f-script: var(--font-pinyon), cursive;
+  --f-titulo: var(--font-cinzel), serif;
+  --f-cuerpo: var(--font-montserrat), sans-serif;
+  --titulo-mayus: uppercase;
+  --titulo-espacio: 0.12em;
+  --radio-boton: 0;
+  --sombra: 0 0 0 1px #2c271a, 0 20px 40px -20px #000;
+  --campo: rgba(255, 255, 255, 0.05);
+  --sello: #b8932b;
+  --patron:
+    repeating-linear-gradient(45deg, rgba(212, 175, 55, 0.045) 0 1px, transparent 1px 18px),
+    repeating-linear-gradient(-45deg, rgba(212, 175, 55, 0.045) 0 1px, transparent 1px 18px);
+  --portada-fondo: radial-gradient(ellipse at center, #1d1b14 0%, #0b0b0a 75%);
+  --portada-texto: #f3e9d2;
+  --portada-acento: #d4af37;
+}
+
+/* 3. Verde salvia — eucalipto y crema */
+.tema-salvia {
+  --fondo: #f1f0e8;
+  --fondo-2: #e4e7da;
+  --superficie: #fbfbf6;
+  --texto: #3d4a3d;
+  --suave: #6f7d6c;
+  --primario: #6b8263;
+  --sobre-primario: #fff;
+  --acento: #a8b89a;
+  --borde: #d9dfcf;
+  --orn-1: #a3b596;
+  --orn-2: #6b8263;
+  --orn-3: #c4d0b8;
+  --orn-4: #8ca07f;
+  --f-script: var(--font-parisienne), cursive;
+  --f-titulo: var(--font-cormorant), serif;
+  --f-cuerpo: var(--font-lato), sans-serif;
+  --portada-fondo: linear-gradient(180deg, #f7f6ef 0%, #e3e8d8 100%);
+  --portada-texto: #3d4a3d;
+  --portada-acento: #6b8263;
+}
+
+/* 4. Azul acuarela — azul empolvado y plata */
+.tema-azul {
+  --fondo: #eef3f8;
+  --fondo-2: #dfe8f1;
+  --superficie: #fbfdff;
+  --texto: #263a52;
+  --suave: #5f7590;
+  --primario: #4f6f96;
+  --sobre-primario: #fff;
+  --acento: #9fb7cf;
+  --borde: #d3dfeb;
+  --orn-1: #8fb0d2;
+  --orn-2: #4f6f96;
+  --orn-3: #b7cde0;
+  --orn-4: #c9d8ec;
+  --f-script: var(--font-allura), cursive;
+  --f-titulo: var(--font-playfair), serif;
+  --f-cuerpo: var(--font-lato), sans-serif;
+  --portada-fondo:
+    radial-gradient(circle at 15% 20%, rgba(143, 176, 210, 0.35), transparent 40%),
+    radial-gradient(circle at 85% 80%, rgba(183, 205, 224, 0.5), transparent 45%),
+    #f6f9fc;
+  --portada-texto: #263a52;
+  --portada-acento: #4f6f96;
+}
+
+/* 5. Lavanda celestial — lila tornasol, estrellas y luna */
+.tema-lavanda {
+  --fondo: #f3effa;
+  --fondo-2: #e9e1f6;
+  --superficie: #fdfbff;
+  --texto: #43385c;
+  --suave: #7a6f93;
+  --primario: #8b74b8;
+  --sobre-primario: #fff;
+  --acento: #b9a6dc;
+  --borde: #e2d9f0;
+  --orn-1: #b9a6dc;
+  --orn-2: #8b74b8;
+  --orn-3: #d6c8ee;
+  --orn-4: #9ad0e6;
+  --f-script: var(--font-great-vibes), cursive;
+  --f-titulo: var(--font-italiana), serif;
+  --f-cuerpo: var(--font-josefin), sans-serif;
+  --titulo-mayus: uppercase;
+  --titulo-espacio: 0.14em;
+  --patron:
+    radial-gradient(1.5px 1.5px at 20px 30px, rgba(139, 116, 184, 0.35), transparent),
+    radial-gradient(1px 1px at 90px 80px, rgba(139, 116, 184, 0.3), transparent),
+    radial-gradient(1.5px 1.5px at 150px 20px, rgba(154, 208, 230, 0.5), transparent);
+  --portada-fondo:
+    radial-gradient(ellipse at 30% 0%, #e6dcf7 0%, transparent 60%),
+    radial-gradient(ellipse at 80% 100%, #d8eef6 0%, transparent 55%),
+    linear-gradient(160deg, #f8f4fd, #efe6fa);
+  --portada-texto: #43385c;
+  --portada-acento: #8b74b8;
+}
+.tema-lavanda.inv {
+  background-size: 180px 110px;
+}
+.tema-lavanda .sin-foto .portada-nombres,
+.tema-lavanda .titulo-seccion,
+.tema-lavanda .hero-tornasol {
+  background: linear-gradient(100deg, #8b74b8, #c3a3e3, #8fc9df, #e3aed6, #8b74b8);
+  background-size: 300% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: tornasol 9s linear infinite;
+}
+@keyframes tornasol {
+  to {
+    background-position: 300% 0;
+  }
+}
+
+/* 6. Terracota boho — tonos tierra y pampas */
+.tema-terracota {
+  --fondo: #f5ebe0;
+  --fondo-2: #ecdccb;
+  --superficie: #fbf5ee;
+  --texto: #5a3a2a;
+  --suave: #8c6a55;
+  --primario: #b5653f;
+  --sobre-primario: #fff;
+  --acento: #d39b6a;
+  --borde: #e8d5c2;
+  --orn-1: #d9b58e;
+  --orn-2: #b5653f;
+  --orn-3: #c99a72;
+  --orn-4: #e8cdb0;
+  --f-script: var(--font-delafield), cursive;
+  --f-titulo: var(--font-fraunces), serif;
+  --f-cuerpo: var(--font-josefin), sans-serif;
+  --radio-boton: 6px;
+  --portada-fondo:
+    radial-gradient(circle at 50% 110%, #e9c7a5 0%, transparent 55%),
+    linear-gradient(180deg, #f8efe5, #f0dfcd);
+  --portada-texto: #5a3a2a;
+  --portada-acento: #b5653f;
+}
+
+/* 7. Vino y oro — merlot romántico */
+.tema-vino {
+  --fondo: #f6efe9;
+  --fondo-2: #efe2da;
+  --superficie: #fffaf6;
+  --texto: #3e1820;
+  --suave: #7d5058;
+  --primario: #7b1e2e;
+  --sobre-primario: #f8e9d8;
+  --acento: #c19a5b;
+  --borde: #ead8ce;
+  --orn-1: #a23a4a;
+  --orn-2: #6a1726;
+  --orn-3: #8a9a6b;
+  --orn-4: #c19a5b;
+  --f-script: var(--font-pinyon), cursive;
+  --f-titulo: var(--font-bodoni), serif;
+  --f-cuerpo: var(--font-lato), sans-serif;
+  --sello: #c19a5b;
+  --portada-fondo: radial-gradient(ellipse at top, #8d2a3b 0%, #5a1220 70%, #420b17 100%);
+  --portada-texto: #f4e3cf;
+  --portada-acento: #d8b47a;
+}
+
+/* 8. Champagne minimal — beige, aire y trazo fino */
+.tema-champagne {
+  --fondo: #faf7f2;
+  --fondo-2: #f2ece2;
+  --superficie: #ffffff;
+  --texto: #3b352d;
+  --suave: #8a8174;
+  --primario: #8f7a58;
+  --sobre-primario: #fff;
+  --acento: #c8b28e;
+  --borde: #ebe4d8;
+  --orn-1: #c8b28e;
+  --orn-2: #a08b6b;
+  --orn-3: #ddd0b8;
+  --orn-4: #efe6d6;
+  --f-script: var(--font-cormorant), serif;
+  --f-titulo: var(--font-josefin), sans-serif;
+  --f-cuerpo: var(--font-josefin), sans-serif;
+  --titulo-mayus: uppercase;
+  --titulo-espacio: 0.3em;
+  --radio-boton: 0;
+  --sombra: none;
+  --portada-fondo: #fbf9f5;
+  --portada-texto: #3b352d;
+  --portada-acento: #8f7a58;
+}
+.tema-champagne .titulo-seccion,
+.tema-champagne .portada-nombres,
+.tema-champagne .grupo-titulo,
+.tema-champagne .pie-texto,
+.tema-champagne .pase-para {
+  font-style: italic;
+  font-weight: 300;
+}
+
+/* 9. Esmeralda — verde joya, oro y hojas tropicales */
+.tema-esmeralda {
+  --fondo: #0f3b2e;
+  --fondo-2: #0c3227;
+  --superficie: #134637;
+  --texto: #f2ead6;
+  --suave: #b9c7b4;
+  --primario: #d8b56a;
+  --sobre-primario: #0f3b2e;
+  --acento: #e9cf8e;
+  --borde: #2a5e4d;
+  --orn-1: #3f8a6e;
+  --orn-2: #d8b56a;
+  --orn-3: #2e7058;
+  --orn-4: #5fa688;
+  --f-script: var(--font-great-vibes), cursive;
+  --f-titulo: var(--font-playfair), serif;
+  --f-cuerpo: var(--font-montserrat), sans-serif;
+  --sombra: 0 20px 40px -24px rgba(0, 0, 0, 0.6);
+  --campo: rgba(255, 255, 255, 0.07);
+  --sello: #b8923f;
+  --patron: radial-gradient(ellipse at 50% -10%, rgba(216, 181, 106, 0.12), transparent 60%);
+  --portada-fondo: radial-gradient(ellipse at top, #18573f 0%, #0d3327 70%);
+  --portada-texto: #f2ead6;
+  --portada-acento: #d8b56a;
+}
+
+/* 10. Istmo bordado — terciopelo negro con flores bordadas */
+.tema-istmo {
+  --fondo: #141012;
+  --fondo-2: #1b1417;
+  --superficie: #211a1d;
+  --texto: #fbefe2;
+  --suave: #d9bfae;
+  --primario: #f05a6e;
+  --sobre-primario: #fff;
+  --acento: #f3b63f;
+  --borde: #45303a;
+  --orn-1: #e8465a;
+  --orn-2: #f3b63f;
+  --orn-3: #4fb08a;
+  --orn-4: #e870a5;
+  --f-script: var(--font-dancing), cursive;
+  --f-titulo: var(--font-yeseva), serif;
+  --f-cuerpo: var(--font-montserrat), sans-serif;
+  --radio-boton: 10px;
+  --sombra: 0 20px 40px -24px #000;
+  --campo: rgba(255, 255, 255, 0.06);
+  --sello: #c8283d;
+  --patron:
+    radial-gradient(ellipse at 20% 0%, rgba(232, 70, 90, 0.12), transparent 50%),
+    radial-gradient(ellipse at 80% 100%, rgba(243, 182, 63, 0.08), transparent 50%);
+  --portada-fondo:
+    radial-gradient(ellipse at 50% 30%, #2a1d22 0%, #120d0f 75%);
+  --portada-texto: #fbefe2;
+  --portada-acento: #f3b63f;
+}
+.tema-istmo .tarjeta {
+  border: 1.5px dashed rgba(243, 182, 63, 0.35);
+}
