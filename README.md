@@ -2,6 +2,8 @@
 
 Plantilla en **Next.js** para vender invitaciones web de XV años, bodas, bautizos, cumpleaños y eventos especiales. Cada invitación es una página que sale de **un solo archivo de datos** por cliente, y se publica **gratis** en Cloudflare Pages.
 
+**Sitio publicado:** https://albertojalj.github.io/invitaciones-digitales/ (catálogo de los 50 estilos y ejemplos). Se actualiza solo con cada cambio en la rama `main`.
+
 **Incluye:** portada con foto o monograma, canción con botón de play, cuenta regresiva, botón "Agregar al calendario", padres y padrinos, ceremonia y recepción con botón a Google Maps, código de vestimenta, lluvia de sobres y mesa de regalos, aviso de "solo adultos", galería, pases con el nombre de cada invitado y confirmación de asistencia por WhatsApp.
 
 ## 50 estilos
